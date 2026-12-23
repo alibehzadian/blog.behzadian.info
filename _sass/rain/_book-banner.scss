@@ -1,9 +1,9 @@
 .wbf-banner {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
-  margin: 2rem 0 2.5rem;
-  padding: 1.4rem 1.6rem;
+  gap: 1.25rem;
+  margin: 1.5rem 0 2rem;
+  padding: 1.05rem 1.3rem;
   background-color: #faf6ee;
   border: 1px solid #e7dfd1;
   border-left: 4px solid #d97706;
@@ -21,7 +21,8 @@
 
     img {
       display: block;
-      width: 96px;
+      width: 80px;
+      max-width: 80px;
       height: auto;
       margin: 0;
       filter: drop-shadow(0 6px 10px rgba(30, 36, 43, 0.18));
