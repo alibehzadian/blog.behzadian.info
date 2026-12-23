@@ -2,6 +2,8 @@
 layout: default
 ---
 
+{% include book-banner.html placement="home-top" %}
+
 <div class="catalogue">
   {% for post in paginator.posts %}
     <a href="{{ post.url | prepend: site.baseurl }}" class="catalogue-item">

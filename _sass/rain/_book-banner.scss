@@ -1,0 +1,123 @@
+.wbf-banner {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 2rem 0 2.5rem;
+  padding: 1.4rem 1.6rem;
+  background-color: #faf6ee;
+  border: 1px solid #e7dfd1;
+  border-left: 4px solid #d97706;
+  border-radius: 6px;
+  font-family: $sans-serif;
+  box-shadow: 0 2px 8px rgba(30, 36, 43, 0.05);
+
+  &__cover {
+    flex: 0 0 auto;
+
+    a {
+      display: block;
+      border: 0;
+    }
+
+    img {
+      display: block;
+      width: 96px;
+      height: auto;
+      margin: 0;
+      filter: drop-shadow(0 6px 10px rgba(30, 36, 43, 0.18));
+      @include transition(transform .2s ease-out);
+
+      &:hover {
+        transform: translateY(-2px);
+      }
+    }
+  }
+
+  &__body {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  &__eyebrow {
+    color: #b45309;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+  }
+
+  &__title {
+    color: #1e242b;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0 0 0.45rem;
+  }
+
+  &__desc {
+    color: #3f4852;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    margin: 0 0 0.95rem;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.85rem 1.2rem;
+  }
+
+  &__cta {
+    display: inline-block;
+    padding: 0.55rem 1.05rem;
+    background-color: #d97706;
+    color: #ffffff !important;
+    font-size: 0.86rem;
+    font-weight: 600;
+    line-height: 1.2;
+    border-radius: 4px;
+    text-decoration: none;
+    @include transition(background-color .15s ease-out);
+
+    &:hover,
+    &:focus {
+      background-color: #b45309;
+      text-decoration: none;
+    }
+  }
+
+  &__secondary {
+    color: #1e242b !important;
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(30, 36, 43, 0.3);
+    padding-bottom: 1px;
+
+    &:hover,
+    &:focus {
+      color: #b45309 !important;
+      border-bottom-color: #b45309;
+      text-decoration: none;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .wbf-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.25rem 1.15rem;
+
+    &__cover img {
+      width: 84px;
+      margin: 0 auto;
+    }
+
+    &__actions {
+      justify-content: center;
+    }
+  }
+}
